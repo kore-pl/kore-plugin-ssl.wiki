@@ -1,3 +1,32 @@
-# 变更记录
+# kore-plugin-ssl · 变更记录
 
-kore-plugin-ssl 的版本演进以仓库 Git 历史与 [README](https://github.com/kore-pl/kore-plugin-ssl#readme) 为准。
+内容忠实摘自仓库 [README.md](https://github.com/kore-pl/kore-plugin-ssl#readme)。
+
+README 无独立对应章节；完整说明见 [使用](Usage) 与 [README](https://github.com/kore-pl/kore-plugin-ssl#readme)。
+
+
+
+## 章节导航
+
+- [能力](Usage#能力)
+- [方法（kore.plugin.v1）](Usage#方法-kore-plugin-v1)
+- [到期告警（ssl.expiring）](Usage#到期告警-ssl-expiring)
+- [自动续期任务（ssl.renew.set）](Usage#自动续期任务-ssl-renew-set)
+- [ACME（内置客户端 + 一键签发）](Usage#acme-内置客户端-一键签发)
+- [续期前备份](Usage#续期前备份)
+- [站点归属登记（ssl.bind.*）](Usage#站点归属登记-ssl-bind)
+- [强制 HTTPS（ssl.https.status，只读判定）](Usage#强制-https-ssl-https-status-只读判定)
+- [内置 ACME 客户端（0.5.0）](Usage#内置-acme-客户端-0-5-0)
+- [校验链（ssl.import）](Usage#校验链-ssl-import)
+- [自签与续期](Usage#自签与续期)
+- [安全边界](Configuration#安全边界)
+- [构建与验收](Installation#构建与验收)
+- [测试](FAQ#测试)
+- [依赖](Configuration#依赖)
+- [开源与贡献](FAQ#开源与贡献)
+- [支持本项目](FAQ#支持本项目)
+
+
+## 相关页面
+
+[首页](Home) · [安装](Installation) · [配置](Configuration) · [使用](Usage) · [常见问题](FAQ) · [变更记录](Changelog)
